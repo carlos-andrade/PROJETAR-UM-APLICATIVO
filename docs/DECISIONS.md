@@ -35,3 +35,13 @@ Este documento contém decisões de produto, arquitetura e governação que cond
 - **Estado:** Pendente
 - **Decisão:** Não está definido se será necessário backend próprio, BaaS ou aplicação local.
 - **Critério:** Decidir com base em sincronização, colaboração, dados sensíveis, integrações, disponibilidade e custos.
+
+
+## ADR-0006 — Direção de produto recomendada: Radar Portugal
+
+- **Estado:** Proposta pendente de aprovação do utilizador
+- **Data:** 2026-12-02
+- **Proposta:** Retomar a direção Radar Portugal, uma aplicação móvel de informação rodoviária para Android e iOS.
+- **Motivo:** É uma direção de produto previamente explorada, com público-alvo e funcionalidades candidatas identificáveis.
+- **Limites:** Não autoriza ainda implementação funcional, nem confirma disponibilidade/legalidade de dados de radares móveis.
+- **Referência:** [PRODUCT-RECOMMENDATION.md](PRODUCT-RECOMMENDATION.md)

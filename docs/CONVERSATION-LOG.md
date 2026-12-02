@@ -37,3 +37,25 @@ Ainda não foram definidos:
 - Branch principal identificada como `main`.
 - Permissão de escrita confirmada.
 - Estrutura documental inicial criada.
+
+
+## 2026-12-02 — Recomendação inicial de produto
+
+### Recomendação apresentada
+
+Retomar a direção **Radar Portugal**, previamente explorada, como aplicação Android/iOS de informação rodoviária, mapas e alertas responsáveis.
+
+### Funcionalidades candidatas
+
+Mapa, informação de radares fixos e zonas de velocidade média, pesquisa por estrada/localidade, favoritos, alertas contextuais, histórico, cache offline e eventual reporte comunitário moderado.
+
+### Condições e ressalvas
+
+- A proposta está pendente de aprovação do utilizador.
+- A disponibilidade, fiabilidade, licença e legalidade das fontes de dados precisam de ser verificadas.
+- Não foi assumida a existência de dados oficiais em tempo real sobre radares móveis.
+- Flutter e PostgreSQL/PostGIS são opções preliminares, ainda não decisões técnicas aprovadas.
+
+### Documento de referência
+
+`docs/PRODUCT-RECOMMENDATION.md`
